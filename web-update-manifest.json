@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
-  "bundleId": "3.10.0.3567",
-  "buildNumber": 3567,
+  "bundleId": "3.10.0.3571",
+  "buildNumber": 3571,
   "webVersion": "3.10.0",
-  "sourceSha": "b0611c3d2432c7b1b844e21a2ff42e9abc0deeb0",
-  "downloadUrl": "https://github.com/albopictus/kitsune-releases/releases/download/web-v3.10.0-3567/web-bundle.zip",
-  "sha256": "1fcaff381e30ebd003b6328e66939e0c6ac33220565c31e80e37bc47cfb28e50",
-  "sizeBytes": 40748986,
+  "sourceSha": "eff42e04c819dbfa78e671c7bb354c1b8e12a8d6",
+  "downloadUrl": "https://github.com/albopictus/kitsune-releases/releases/download/web-v3.10.0-3571/web-bundle.zip",
+  "sha256": "6e13568ee708fd3d828cb2465801f53586b6118f567b0501909f64e4596b87d8",
+  "sizeBytes": 40755691,
   "runtimeId": 10,
-  "publishedAt": "2026-11-28T17:13:41.748Z",
+  "publishedAt": "2026-11-29T08:02:34.084Z",
   "releaseNotes": [
-    "Web 热更新构建 #3567 (b0611c3)",
+    "Web 热更新构建 #3571 (eff42e0)",
     "即开即用，秒级静默更新"
   ],
   "signatureAlgorithm": "ECDSA_P256_SHA256",
   "keyId": "foxos-web-2026-01",
-  "signature": "wcMlKAj5fAscKsPAYxZxb+L+n8BdNA21SaHofo2zG/3YBVVA/qmiFGANUg5NWaYn1Cw9RedG/+GxmKOIB3Koeg=="
+  "signature": "L985I7dPJrixJF5GhGccrzstEPwb43sf7JkBIDv/w/rCTlWH4dxb1E+jd8QPi20LaivGzrGd9oFagFW2/945pg=="
 }
