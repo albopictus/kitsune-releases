@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
-  "bundleId": "3.10.0.3625",
-  "buildNumber": 3625,
+  "bundleId": "3.10.0.3629",
+  "buildNumber": 3629,
   "webVersion": "3.10.0",
-  "sourceSha": "fdea747bd98d1ca4391dad6ae75313d3de86c0d2",
-  "downloadUrl": "https://github.com/albopictus/kitsune-releases/releases/download/android-v3.10.0-100264/web-bundle.zip",
-  "sha256": "b8b394a385ea3472c0cd5a362c4d264f57bbaf14e493f3274fedc44bc2ddc9e1",
-  "sizeBytes": 41397705,
+  "sourceSha": "fe5b9f31ff612d71cb9abdce86835d290715ed95",
+  "downloadUrl": "https://github.com/albopictus/kitsune-releases/releases/download/web-v3.10.0-3629/web-bundle.zip",
+  "sha256": "df06bd1ed8fe8d9bd9ea26926a716ca6206ed7af148c68c21cc118f58501f250",
+  "sizeBytes": 41399680,
   "runtimeId": 13,
-  "publishedAt": "2026-12-04T12:50:58.065Z",
+  "publishedAt": "2026-12-04T15:05:07.619Z",
   "releaseNotes": [
-    "Web 热更新构建 #3625 (fdea747)",
+    "Web 热更新构建 #3629 (fe5b9f3)",
     "即开即用，秒级静默更新"
   ],
   "signatureAlgorithm": "ECDSA_P256_SHA256",
   "keyId": "foxos-web-2026-01",
-  "signature": "L5HDQgId8EiKnvfUdMHTHd9yPeNny9YQbyGIodNNctUiGNrV8kjl8MV8AnGaIcdvEwnYf2WMsllaEO9g+7bwDw=="
+  "signature": "PB60h70hN5toYD58Lbg0ZkcvltYL/lFLSHg1scBNn/L9bbbD7Z9Icta+C+d1PpVtAe7mZbWZMzkulXSFBpucWw=="
 }
