@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "versionCode": 100275,
+  "versionCode": 100276,
   "versionName": "v3.10.0 (Kitsune)",
-  "sourceSha": "1c743b0a4996640232c12268d4cddc03cb073d33",
+  "sourceSha": "0f36c1a3ac69a3f8f27c4d29edb90c9389f4325c",
   "apkUrl": "https://github.com/albopictus/kitsune-releases/releases/latest/download/FoxOS-latest.apk",
-  "sha256": "9faf7dc14813e4ba005f9e7001a8f4f451bac5cf420c5dd89eaa3b8c97bd04d6",
-  "sizeBytes": 47671591,
-  "publishedAt": "2026-12-07T15:56:17.584Z",
+  "sha256": "c8048bc374ef76dbd026cc281211542d45b0a2daede55f897e4b3ca06a48d0d7",
+  "sizeBytes": 47674168,
+  "publishedAt": "2026-12-07T17:17:43.423Z",
   "releaseNotes": [
-    "构建 #275 (1c743b0)",
+    "构建 #276 (0f36c1a)",
     "包含最新底座与原生依赖更新"
   ]
 }
